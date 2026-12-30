@@ -31,7 +31,7 @@ A **Retrieval-Augmented Generation (RAG)**-based pipeline designed to streamline
 
 1. Clone the repository:
    ```bash
-   https://github.com/suman-bellam/LegalRAG.git
+   https://github.com/sudheer2005-j/LegalRAG.git
    cd rag-legal-assistant
    ```
 
